@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "away": "Ratchaburi",
+      "competition": "ASEAN Club Championship",
+      "espnSlug": null,
+      "home": "Borneo",
+      "id": "borneo-ratchaburi-20261216",
+      "kickoff": "2026-12-16T19:00:00+07:00",
+      "venue": "Segiri"
+    },
+    {
+      "away": "Lion City Sailors",
+      "competition": "AFC Challenge League",
+      "espnSlug": null,
+      "home": "Svay Rieng",
+      "id": "svayrieng-lioncity-20261217",
+      "kickoff": "2026-12-17T19:00:00+07:00"
+    },
+    {
+      "away": "Công an nhân dân",
+      "competition": "Hạng Nhất Việt Nam",
+      "espnSlug": null,
+      "home": "Bình Minh Sài Gòn",
+      "id": "binhminh-cand-20261218",
+      "kickoff": "2026-12-18T17:00:00+07:00",
+      "tentative": true,
+      "venue": "Bà Rịa"
+    },
+    {
+      "away": "Cerezo Osaka",
+      "competition": "Nhật Bản",
+      "espnAway": "Cerezo",
+      "espnHome": "JEF",
+      "espnSlug": "jpn.1",
+      "home": "JEF United",
+      "id": "jef-cerezo-20261219",
+      "kickoff": "2026-12-19T11:00:00+07:00"
+    },
+    {
+      "away": "Becamex TP.HCM",
+      "competition": "V.League 1",
+      "espnSlug": null,
+      "home": "Long An",
+      "id": "longan-becamex-20261219",
+      "kickoff": "2026-12-19T15:30:00+07:00"
+    },
+    {
+      "away": "Hamburger SV",
+      "competition": "2. Bundesliga",
+      "espnAway": "Hamburg",
+      "espnHome": "Elversberg",
+      "espnSlug": "ger.2",
+      "home": "Elversberg",
+      "id": "elversberg-hsv-20261219",
+      "kickoff": "2026-12-19T21:30:00+07:00"
+    },
+    {
+      "away": "Monza",
+      "competition": "Serie B",
+      "espnAway": "Monza",
+      "espnHome": "Venezia",
+      "espnSlug": "ita.2",
+      "home": "Venezia",
+      "id": "venezia-monza-20261220",
+      "kickoff": "2026-12-20T21:00:00+07:00"
+    },
+    {
+      "away": "Manchester United",
+      "competition": "Premier League",
+      "espnAway": "Manchester United",
+      "espnHome": "Arsenal",
+      "espnSlug": "eng.1",
+      "home": "Arsenal",
+      "id": "arsenal-mu-20261220",
+      "kickoff": "2026-12-20T23:30:00+07:00",
+      "venue": "Emirates"
+    },
+    {
+      "away": "Kuching City",
+      "competition": "Malaysia Super League",
+      "espnAway": "Kuching",
+      "espnHome": "Terengganu",
+      "espnSlug": "mys.1",
+      "home": "Terengganu",
+      "id": "terengganu-kuching-20261223",
+      "kickoff": "2026-12-23T20:00:00+07:00"
+    },
+    {
+      "away": "Al Arabi",
+      "competition": "AFC",
+      "espnSlug": null,
+      "home": "Al Jazeera",
+      "id": "aljazeera-alarabi-20261224",
+      "kickoff": "2026-12-24T20:00:00+07:00"
+    },
+    {
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "espnAway": "Newcastle",
+      "espnHome": "Western Sydney",
+      "espnSlug": "aus.1",
+      "home": "Western Sydney Wanderers",
+      "id": "wsw-newcastlejets-20261226",
+      "kickoff": "2026-12-26T15:40:00+07:00"
+    },
+    {
+      "away": "Rayong",
+      "competition": "Thai League 1",
+      "espnAway": "Rayong",
+      "espnHome": "Chiangrai",
+      "espnSlug": "tha.1",
+      "home": "Chiangrai United",
+      "id": "chiangrai-rayong-20261226",
+      "kickoff": "2026-12-26T19:30:00+07:00"
+    },
+    {
+      "away": "Nottingham Forest",
+      "competition": "Premier League",
+      "espnAway": "Nottingham",
+      "espnHome": "Manchester United",
+      "espnSlug": "eng.1",
+      "home": "Manchester United",
+      "id": "mu-forest-20261227",
+      "kickoff": "2026-12-27T23:30:00+07:00",
+      "venue": "Old Trafford"
+    },
+    {
+      "away": "Bahia",
+      "competition": "Brasileirão",
+      "espnAway": "Bahia",
+      "espnHome": "Botafogo",
+      "espnSlug": "bra.1",
+      "home": "Botafogo",
+      "id": "botafogo-bahia-20261229",
+      "kickoff": "2026-12-29T07:00:00+07:00"
+    },
+    {
+      "away": "Johor Darul Ta'zim",
+      "competition": "Malaysia Super League",
+      "espnAway": "Johor",
+      "espnHome": "Melaka",
+      "espnSlug": "mys.1",
+      "home": "Melaka",
+      "id": "melaka-jdt-20261230",
+      "kickoff": "2026-12-30T20:00:00+07:00"
+    },
+    {
+      "away": "Sunderland",
+      "competition": "Premier League",
+      "espnAway": "Sunderland",
+      "espnHome": "Manchester United",
+      "espnSlug": "eng.1",
+      "home": "Manchester United",
+      "id": "mu-sunderland-20261231",
+      "kickoff": "2026-12-31T02:30:00+07:00",
+      "venue": "Old Trafford"
+    }
+  ],
+  "note": "Lịch bình luận bóng đá BLV Hấu còn lại tháng 12/2026 (giờ VN, +07). espnSlug null = chỉ nhắc trận, không poll tỉ số. espnHome/espnAway là chuỗi con để khớp tên đội trên ESPN scoreboard."
+}
